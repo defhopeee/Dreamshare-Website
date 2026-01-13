@@ -238,7 +238,7 @@ This project is created for demonstration purposes.
 
 ## 🙏 Credits
 
-- Design by [Areto](https://www.areto.com)
+- Design by [Hope Nyambura](https://hopenyambura.co.ke/)
 - Movie data from [TMDB](https://www.themoviedb.org)
 - Built with [Next.js](https://nextjs.org)
 
