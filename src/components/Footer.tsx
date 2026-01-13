@@ -43,7 +43,7 @@ export default function Footer() {
         {/* Design Credit */}
         <div className={styles.credit}>
           <p>
-            Design by <a href="https://www.areto.com" target="_blank" rel="noopener noreferrer">Areto</a>
+            Design by <a href="https://hopenyambura.co.ke/" target="_blank" rel="noopener noreferrer">Hope Nyambura</a>
           </p>
           <p>© {currentYear} Dreamshare. All rights reserved.</p>
         </div>
